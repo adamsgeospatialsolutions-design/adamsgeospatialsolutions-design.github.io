@@ -1,0 +1,61 @@
+/* Project detail pages */
+:root {
+	--ink: #0f172a; --body: #334155; --muted: #64748b; --line: #e2e8f0;
+	--teal: #0f766e; --teal-2: #14b8a6; --teal-soft: #f0fdfa; --bg: #f8fafc;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: var(--body); background: var(--bg); line-height: 1.65; }
+a { color: var(--teal); }
+.pd-topbar {
+	position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center;
+	padding: 0.9rem 2rem; background: rgba(15, 23, 42, 0.92); backdrop-filter: blur(6px);
+}
+.pd-brand { color: #fff; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; font-size: 0.9rem; }
+.pd-topbar nav a { color: #cbd5e1; text-decoration: none; margin-left: 1.5rem; font-size: 0.9rem; }
+.pd-topbar nav a:hover { color: #5eead4; }
+.pd-inner { max-width: 1000px; margin: 0 auto; padding: 0 2rem; }
+.pd-hero { background: linear-gradient(135deg, #134e4a 0%, #0f172a 75%); color: #e2e8f0; padding: 4rem 0 3rem; }
+.pd-eyebrow { text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.75rem; color: #5eead4; margin: 0 0 0.6rem; font-weight: 600; }
+.pd-hero h1 { color: #fff; font-size: 2.3rem; line-height: 1.2; margin: 0 0 1rem; }
+.pd-lede { font-size: 1.05rem; max-width: 52rem; margin: 0 0 1rem; }
+.pd-skill { font-size: 0.95rem; max-width: 52rem; margin: 0 0 1.2rem; color: #cbd5e1; }
+.pd-skill strong { color: #5eead4; }
+.project-tech { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0 0 1.5rem; padding: 0; }
+.project-tech span { font-size: 0.75rem; padding: 0.25rem 0.7rem; border-radius: 999px; background: rgba(45, 212, 191, 0.15); color: #99f6e4; border: 1px solid rgba(45, 212, 191, 0.35); }
+.pd-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.pd-actions--end { margin: 3rem 0 1rem; }
+.button {
+	display: inline-block; padding: 0.7rem 1.4rem; border-radius: 8px; font-weight: 600; font-size: 0.9rem; text-decoration: none;
+	border: 1px solid rgba(148, 163, 184, 0.6); color: inherit; transition: background 0.2s, border-color 0.2s;
+}
+.pd-hero .button { color: #e2e8f0; }
+.button:hover { border-color: var(--teal-2); }
+.button.primary { background: var(--teal-2); border-color: var(--teal-2); color: #042f2e !important; }
+.button.primary:hover { background: #2dd4bf; }
+.pd-main { padding-top: 2.5rem; padding-bottom: 2rem; }
+.pd-section { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 1.6rem 1.8rem; margin-bottom: 1.5rem; }
+.pd-section h2 { color: var(--ink); font-size: 1.25rem; margin: 0 0 0.9rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--teal-soft); }
+.pd-section p:last-child, .pd-section ul:last-child, .pd-section ol:last-child { margin-bottom: 0; }
+.pd-section li { margin-bottom: 0.35rem; }
+.pd-facts { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.pd-facts th { text-align: left; width: 28%; color: var(--ink); padding: 0.55rem 1rem 0.55rem 0; vertical-align: top; font-weight: 600; }
+.pd-facts td { padding: 0.55rem 0; }
+.pd-facts tr + tr { border-top: 1px solid var(--line); }
+.pd-table-wrap { overflow-x: auto; }
+.pd-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+.pd-table th { background: var(--teal); color: #fff; text-align: left; padding: 0.6rem 0.8rem; font-weight: 600; }
+.pd-table td { padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.pd-table tr:nth-child(even) td { background: #f8fafc; }
+.pd-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; }
+.pd-gallery figure { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.pd-gallery img { display: block; width: 100%; height: 260px; object-fit: contain; background: #fff; }
+.pd-gallery figcaption { font-size: 0.82rem; color: var(--muted); padding: 0.6rem 0.9rem 0.8rem; border-top: 1px solid var(--line); }
+.pd-footer { text-align: center; font-size: 0.82rem; color: var(--muted); padding: 2rem 1rem 3rem; }
+@media (max-width: 720px) {
+	.pd-inner { padding: 0 1.2rem; }
+	.pd-hero h1 { font-size: 1.7rem; }
+	.pd-gallery { grid-template-columns: 1fr; }
+	.pd-topbar { padding: 0.8rem 1.2rem; }
+	.pd-facts th { width: 40%; }
+}

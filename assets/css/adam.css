@@ -1,0 +1,40 @@
+/* Adam Sullivan additions on top of main.css */
+.project-item--rich .project-desc--systems strong { color: #0f766e; }
+.project-item img { background: #0f172a; }
+
+#four .edu-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1.25rem;
+	margin-bottom: 2rem;
+}
+#four.wrapper { background: #f1f5f9; }
+#four .edu-card {
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+	border-radius: 10px;
+	padding: 1.25rem 1.4rem;
+}
+#four .edu-card h3 { margin: 0 0 0.4rem; font-size: 1.05em; color: #0f172a; }
+#four .edu-meta { margin: 0; font-size: 0.85em; line-height: 1.55; color: #475569; }
+#four .cert-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 0.75rem 1.5rem;
+}
+#four .cert-list li {
+	padding: 0.7rem 1rem 0.7rem 1.1rem;
+	border-left: 3px solid #2dd4bf;
+	background: #ffffff;
+	border-radius: 0 8px 8px 0;
+}
+#four .cert-list strong { display: block; font-size: 0.92em; color: #0f172a; }
+#four .cert-list span { font-size: 0.8em; color: #64748b; }
+@media screen and (max-width: 980px) {
+	#four .edu-grid { grid-template-columns: 1fr; }
+	#four .cert-list { grid-template-columns: 1fr; }
+}
