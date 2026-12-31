@@ -49,8 +49,8 @@
 							<h1>ADAM SULLIVAN</h1>
 							<p class="hero-role">GIS &amp; Remote Sensing Analysis · ArcGIS · Google Earth Engine · Python</p>
 							<h2 class="punch-line"><em>I turn satellite imagery into clear answers about what&#x27;s changing on the ground.</em></h2>
-							<ul class="hero-usp" aria-label="Key strengths"><li><strong>ArcGIS</strong><span>ArcGIS Online · StoryMaps · Experience Builder</span></li><li><strong>GEE</strong><span>Satellite imagery · Change detection · Spectral analysis</span></li><li><strong>Python</strong><span>rasterio · NumPy · matplotlib</span></li><li><strong>3.5 yrs</strong><span>SQL · Oracle · Data validation at scale</span></li><li><strong>17</strong><span>GIS &amp; RS projects</span></li></ul>
-							<p>I build web maps, dashboards and remote sensing workflows, from Sentinel-2 vegetation and land cover analysis in Google Earth Engine and Python to ArcGIS Experience Builder apps, StoryMaps and Dashboards.</p><p>Before GIS, I spent three and a half years as a database and systems analyst in higher education, writing SQL, maintaining Oracle and SQL Server systems and protecting FERPA-regulated records. That work shaped how I handle geospatial data: validate it first, document it, and make it easy for other people to use. I am looking for GIS analyst and remote sensing roles.</p>
+							<ul class="hero-usp" aria-label="Key strengths"><li><strong>ArcGIS</strong><span>ArcGIS Online · StoryMaps · Experience Builder</span></li><li><strong>GEE</strong><span>Satellite imagery · Change detection · Spectral analysis</span></li><li><strong>Python</strong><span>rasterio · NumPy · matplotlib · SAR imagery</span></li><li><strong>3.5 yrs</strong><span>SQL · Oracle · Data validation at scale</span></li><li><strong>17</strong><span>GIS &amp; RS projects</span></li></ul>
+							<p>I design remote sensing workflows, web maps and dashboards that analyze vegetation, classify land cover and detect change over time, taking Earth observation data from raw satellite imagery to clear, usable results.</p><p>Before GIS, I spent three and a half years as a database and systems analyst in higher education, writing SQL, maintaining Oracle and SQL Server systems and protecting FERPA-regulated records. That work shaped how I handle geospatial data: validate it first, document it, and make it easy for other people to use. I am looking for GIS analyst and remote sensing roles.</p>
 							<ul class="actions">
 								<li><a href="#two" class="button primary scrolly">View projects</a></li>
 								<li><a href="#one" class="button scrolly">Experience</a></li>
@@ -64,14 +64,14 @@
 						<h2 class="section-title">Projects</h2>
 						<div class="project-filters"><span class="filter-link active" data-filter="all">All</span><span class="filter-link" data-filter="rs">Remote Sensing</span><span class="filter-link" data-filter="webgis">Web GIS Apps</span><span class="filter-link" data-filter="analysis">Spatial Analysis</span></div>
 						<div class="project-grid">
-							<div class="project-item project-item--rich" data-category="rs">
-								<h3>Does Sentinel-1 Make a Cropland Classifier More Reliable Year to Year?</h3>
-								<img src="images/sentinel1.jpg" alt="Does Sentinel-1 Make a Cropland Classifier More Reliable Year to Year? preview" loading="lazy">
+							<div class="project-item project-item--rich" data-category="rs analysis">
+								<h3>Does Radar Help a Land-Cover Classifier Carry Over to the Next Year?</h3>
+								<img src="images/radar-split-county.jpg" alt="Does Radar Help a Land-Cover Classifier Carry Over to the Next Year? preview" loading="lazy">
 								<div class="project-item-body">
-									<p class="project-desc">A Tompkins County, NY test of whether adding Sentinel-1 radar to a cropland classifier makes its results more consistent from one year to the next. In progress.</p>
-									<p class="project-desc project-desc--systems"><strong>GIS Skill:</strong> Multi-sensor classification design (optical plus SAR) and year-to-year reliability testing.</p>
-									<p class="project-tech" aria-label="Skills demonstrated"><span>Sentinel-1</span><span>SAR</span><span>Cropland classification</span><span>In progress</span></p>
-									
+									<p class="project-desc">Tested whether adding Sentinel-1 radar to Sentinel-2 imagery helps a classifier trained on 2023 hold its accuracy in 2024, across 811,367 cells in Tompkins County, NY. Radar gave no consistent benefit: the accuracy drop shrank by 0.17 points with a random forest but grew by 0.49 with gradient boosting.</p>
+									<p class="project-desc project-desc--systems"><strong>GIS Skill:</strong> Optical and SAR data fusion, spatial cross-validation by field, and accuracy assessment against the USDA Cropland Data Layer.</p>
+									<p class="project-tech" aria-label="Skills demonstrated"><span>Python</span><span>scikit-learn</span><span>Sentinel-1 SAR</span><span>Sentinel-2</span><span>Spatial cross-validation</span></p>
+									<div class="project-actions"><a href="https://github.com/adamsgeospatialsolutions-design/coding4sds-book" class="button small primary project-action-launch" target="_blank" rel="noopener noreferrer">View on GitHub</a></div>
 								</div>
 							</div>
 							<div class="project-item project-item--rich" data-category="rs">
