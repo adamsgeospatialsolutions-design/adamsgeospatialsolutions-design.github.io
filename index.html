@@ -17,6 +17,23 @@
 		<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<link rel="stylesheet" href="assets/css/adam.css" />
+		<style>
+			/* Featured "Read the Study" button on the radar project card */
+			.project-item--rich .project-actions--study { flex-direction: column; gap: 0.6rem; }
+			.project-item--rich .project-actions--study .button.small.project-action-study {
+				order: 1; flex: none; width: 100%; height: 3.5em; line-height: 3.5em; font-size: 0.8em;
+				background-color: #0f766e !important; color: #fff !important;
+				box-shadow: 0 4px 12px rgba(15, 118, 110, 0.35) !important;
+			}
+			.project-item--rich .project-actions--study .button.small.project-action-study:hover { background-color: #115e59 !important; color: #fff !important; }
+			.project-item--rich .project-actions--study .button.small.project-action-details {
+				order: 2; flex: none; width: 100%;
+				background-color: transparent !important; color: #334155 !important;
+				box-shadow: inset 0 0 0 1px rgba(71, 85, 105, 0.45) !important;
+			}
+			.project-item--rich .project-actions--study .button.small.project-action-details:hover { background-color: #f1f5f9 !important; color: #1e293b !important; }
+			.project-item--rich .project-actions--study .button:focus-visible { outline: 3px solid #14b8a6; outline-offset: 3px; }
+		</style>
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
 	<body class="is-preload">
@@ -71,7 +88,7 @@
 									<p class="project-desc">Tested whether adding Sentinel-1 radar to Sentinel-2 imagery helps a classifier trained on 2023 hold its accuracy in 2024, across 811,367 cells in Tompkins County, NY. Radar gave no consistent benefit: the accuracy drop shrank by 0.17 points with a random forest but grew by 0.49 with gradient boosting.</p>
 									<p class="project-desc project-desc--systems"><strong>GIS Skill:</strong> Optical and SAR data fusion, spatial cross-validation by field, and accuracy assessment against the USDA Cropland Data Layer.</p>
 									<p class="project-tech" aria-label="Skills demonstrated"><span>Python</span><span>scikit-learn</span><span>Sentinel-1 SAR</span><span>Sentinel-2</span><span>Spatial cross-validation</span></p>
-									<div class="project-actions"><a href="https://github.com/adamsgeospatialsolutions-design/coding4sds-book" class="button small primary project-action-launch" target="_blank" rel="noopener noreferrer">View on GitHub</a></div>
+									<div class="project-actions project-actions--study"><a href="https://adamsgeospatialsolutions-design.github.io/coding4sds-book/" class="button small primary project-action-study" target="_blank" rel="noopener noreferrer">Read the Study &rarr;</a><a href="https://github.com/adamsgeospatialsolutions-design/coding4sds-book" class="button small project-action-details" target="_blank" rel="noopener noreferrer">View on GitHub</a></div>
 								</div>
 							</div>
 							<div class="project-item project-item--rich" data-category="rs">
